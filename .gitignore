@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Spark
+derby.log
+metastore_db/
+spark-warehouse/
+*.jar
+
+# Data — large files not committed
+tmp/
+data/
+
+# Credentials — never commit real keys
+config_local.py
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/

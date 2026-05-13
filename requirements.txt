@@ -1,0 +1,13 @@
+pyspark==3.5.1
+
+pymongo[srv]>=4.6
+dnspython>=2.6
+
+requests>=2.31
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+tqdm>=4.66
+
+boto3>=1.34
